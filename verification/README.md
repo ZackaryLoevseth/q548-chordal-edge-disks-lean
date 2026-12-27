@@ -1,0 +1,1 @@
+10 named targets checked using pinned Lean 4.37.0-rc1 and Mathlib. Independent statement fidelity reviewed. Challenge contains intentional proof placeholders; Solution contains none. Public full mechanical preflight is separate.

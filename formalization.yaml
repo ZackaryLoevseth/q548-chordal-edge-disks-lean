@@ -1,0 +1,142 @@
+{
+  "version": "v0.4",
+  "project": {
+    "name": "The first packing–covering gaps for edge disks in chordal graphs — scoped Lean companion",
+    "description": "Exact connected graph distance and disk/neighborhood identities; bag-demand hit equivalence conditional on bag representation, inner anticompleteness, and generic finite interval greedy minmax equality. Chordal clique-tree and projection bridges, graph order thresholds, classification and census remain unformalized.",
+    "authors": [
+      "Zackary Loevseth"
+    ],
+    "responsible_maintainers": [
+      "Zackary Loevseth"
+    ],
+    "license": "Apache-2.0"
+  },
+  "classification": {
+    "arxiv": [
+      "math.CO"
+    ],
+    "msc2020": [
+      "05C69"
+    ]
+  },
+  "sources": [
+    {
+      "title": "The first packing–covering gaps for edge disks in chordal graphs",
+      "authors": [
+        "Zackary Loevseth"
+      ],
+      "type": "other",
+      "location": "Companion manuscript, December 2026, private draft; no public paper identifier yet.",
+      "relationship": "formalizes",
+      "note": "Exact connected graph distance and disk/neighborhood identities; bag-demand hit equivalence conditional on bag representation, inner anticompleteness, and generic finite interval greedy minmax equality. Chordal clique-tree and projection bridges, graph order thresholds, classification and census remain unformalized."
+    }
+  ],
+  "status": {
+    "scope": "Exact connected graph distance and disk/neighborhood identities; bag-demand hit equivalence conditional on bag representation, inner anticompleteness, and generic finite interval greedy minmax equality. Chordal clique-tree and projection bridges, graph order thresholds, classification and census remain unformalized.",
+    "sorry_count": 0,
+    "sorry_in_definitions": 0,
+    "axioms": [
+      "propext",
+      "Classical.choice",
+      "Quot.sound"
+    ]
+  },
+  "automation": {
+    "methods": [
+      {
+        "method": "agent",
+        "models": [
+          "GPT (OpenAI)"
+        ],
+        "framework": "Codex",
+        "tool_setup": "Independent research lanes authored and ported Lean source, checked statement scope, and ran pinned Lean compilation and axiom checks."
+      }
+    ],
+    "notes": "Zackary Loevseth designed the orchestration and verification workflow."
+  },
+  "fidelity": {
+    "divergences": "Exact connected graph distance and disk/neighborhood identities; bag-demand hit equivalence conditional on bag representation, inner anticompleteness, and generic finite interval greedy minmax equality. Chordal clique-tree and projection bridges, graph order thresholds, classification and census remain unformalized."
+  },
+  "review": {
+    "status": "agent-reviewed",
+    "reviewers": [
+      "GPT (OpenAI)"
+    ],
+    "notes": "Independent exact statement fidelity review passed. Pinned Lean direct compiler and target standard axiom audits passed. Official full mechanical run and registration not yet executed."
+  },
+  "alignment": {
+    "statements": [
+      {
+        "source": "Exact connected graph distance and disk/neighborhood identities; bag-demand hit equivalence conditional on bag representation, inner anticompleteness, and generic finite interval greedy minmax equality. Chordal clique-tree and projection bridges, graph order thresholds, classification and census remain unformalized.",
+        "lean": "Q548.greedy_separation",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component, see theorem hypotheses and scope; no full-paper certification."
+      },
+      {
+        "source": "Exact connected graph distance and disk/neighborhood identities; bag-demand hit equivalence conditional on bag representation, inner anticompleteness, and generic finite interval greedy minmax equality. Chordal clique-tree and projection bridges, graph order thresholds, classification and census remain unformalized.",
+        "lean": "Q548.interval_cover_packing",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component, see theorem hypotheses and scope; no full-paper certification."
+      },
+      {
+        "source": "Exact connected graph distance and disk/neighborhood identities; bag-demand hit equivalence conditional on bag representation, inner anticompleteness, and generic finite interval greedy minmax equality. Chordal clique-tree and projection bridges, graph order thresholds, classification and census remain unformalized.",
+        "lean": "Q548.packing_le_cover",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component, see theorem hypotheses and scope; no full-paper certification."
+      },
+      {
+        "source": "Exact connected graph distance and disk/neighborhood identities; bag-demand hit equivalence conditional on bag representation, inner anticompleteness, and generic finite interval greedy minmax equality. Chordal clique-tree and projection bridges, graph order thresholds, classification and census remain unformalized.",
+        "lean": "Q548.interval_optima_agree",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component, see theorem hypotheses and scope; no full-paper certification."
+      },
+      {
+        "source": "Exact connected graph distance and disk/neighborhood identities; bag-demand hit equivalence conditional on bag representation, inner anticompleteness, and generic finite interval greedy minmax equality. Chordal clique-tree and projection bridges, graph order thresholds, classification and census remain unformalized.",
+        "lean": "Q548.midpoint_iff",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component, see theorem hypotheses and scope; no full-paper certification."
+      },
+      {
+        "source": "Exact connected graph distance and disk/neighborhood identities; bag-demand hit equivalence conditional on bag representation, inner anticompleteness, and generic finite interval greedy minmax equality. Chordal clique-tree and projection bridges, graph order thresholds, classification and census remain unformalized.",
+        "lean": "Q548.edge_disk_intersect_iff",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component, see theorem hypotheses and scope; no full-paper certification."
+      },
+      {
+        "source": "Exact connected graph distance and disk/neighborhood identities; bag-demand hit equivalence conditional on bag representation, inner anticompleteness, and generic finite interval greedy minmax equality. Chordal clique-tree and projection bridges, graph order thresholds, classification and census remain unformalized.",
+        "lean": "Q548.ball_closed_neighborhood",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component, see theorem hypotheses and scope; no full-paper certification."
+      },
+      {
+        "source": "Exact connected graph distance and disk/neighborhood identities; bag-demand hit equivalence conditional on bag representation, inner anticompleteness, and generic finite interval greedy minmax equality. Chordal clique-tree and projection bridges, graph order thresholds, classification and census remain unformalized.",
+        "lean": "Q548.edge_disk_closed_neighborhood",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component, see theorem hypotheses and scope; no full-paper certification."
+      },
+      {
+        "source": "Exact connected graph distance and disk/neighborhood identities; bag-demand hit equivalence conditional on bag representation, inner anticompleteness, and generic finite interval greedy minmax equality. Chordal clique-tree and projection bridges, graph order thresholds, classification and census remain unformalized.",
+        "lean": "Q548.bag_demand_hit",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component, see theorem hypotheses and scope; no full-paper certification."
+      },
+      {
+        "source": "Exact connected graph distance and disk/neighborhood identities; bag-demand hit equivalence conditional on bag representation, inner anticompleteness, and generic finite interval greedy minmax equality. Chordal clique-tree and projection bridges, graph order thresholds, classification and census remain unformalized.",
+        "lean": "Q548.disjoint_demands_inner_anticomplete",
+        "module": "Solution",
+        "status": "proved",
+        "note": "Exact scoped component, see theorem hypotheses and scope; no full-paper certification."
+      }
+    ]
+  },
+  "acknowledgements": "Lean 4 and Mathlib."
+}

@@ -1,0 +1,21 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "Q548.greedy_separation",
+    "Q548.interval_cover_packing",
+    "Q548.packing_le_cover",
+    "Q548.interval_optima_agree",
+    "Q548.midpoint_iff",
+    "Q548.edge_disk_intersect_iff",
+    "Q548.ball_closed_neighborhood",
+    "Q548.edge_disk_closed_neighborhood",
+    "Q548.bag_demand_hit",
+    "Q548.disjoint_demands_inner_anticomplete"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}
